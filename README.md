@@ -9,13 +9,14 @@
 > 행정안전부 또는 공직자통합메일 운영 기관이 만든 공식 프로그램이 아닙니다.
 > 업무용 PC에서 쓸 수 있는 범위는 기관에 따라 다를 수 있습니다.
 
+- 🧩 크롬 웹 스토어: https://chromewebstore.google.com/detail/jjofofhkpkbkhdkjmobngmpkmbgegmik
 - 📄 설명 페이지: https://hessedtov.github.io/korea-mail-notifier/
 - ▶️ 소개 동영상: https://www.youtube.com/watch?v=K6is-JRe3_g
 
 ![메일 화면 안 빠른 검색 탭](images/screenshot-1.png)
 
 ## 설치하기
-크롬 웹 스토어 등록 심사 중입니다. 등록이 끝나면 여기에 설치 링크를 걸어 둡니다.
+[크롬 웹 스토어](https://chromewebstore.google.com/detail/jjofofhkpkbkhdkjmobngmpkmbgegmik)에서 **Chrome에 추가**를 누르면 설치됩니다.
 스토어에서 설치하면 새 버전이 나올 때 저절로 업데이트됩니다.
 
 ## 주요 기능
