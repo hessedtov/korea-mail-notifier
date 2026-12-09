@@ -11,7 +11,7 @@
 
 - 🧩 크롬 웹 스토어: https://chromewebstore.google.com/detail/jjofofhkpkbkhdkjmobngmpkmbgegmik
 - 🐳 웨일 스토어: https://store.whale.naver.com/detail/mjkflaokpipliimeglogkmkpdhialmed
-- 🌐 엣지 애드온: 심사 중 (그전에는 엣지에서 크롬 웹 스토어로 설치 가능)
+- 🌐 엣지 애드온: https://microsoftedge.microsoft.com/addons/detail/gjmgnhcamgfhjpbdbembgpglhbfgkkhk
 - 📄 설명 페이지: https://hessedtov.github.io/korea-mail-notifier/
 - ▶️ 소개 동영상: https://www.youtube.com/watch?v=K6is-JRe3_g
 
@@ -20,7 +20,7 @@
 ## 설치하기
 - 크롬: [크롬 웹 스토어](https://chromewebstore.google.com/detail/jjofofhkpkbkhdkjmobngmpkmbgegmik)에서 **Chrome에 추가**
 - 웨일: [웨일 스토어](https://store.whale.naver.com/detail/mjkflaokpipliimeglogkmkpdhialmed)에서 **설치**
-- 엣지: 애드온 스토어 심사 중. 그전에는 엣지에서 크롬 웹 스토어를 열고 **다른 스토어의 확장 허용** → **Chrome에 추가**
+- 엣지: [엣지 애드온](https://microsoftedge.microsoft.com/addons/detail/gjmgnhcamgfhjpbdbembgpglhbfgkkhk)에서 **받기** → **확장 추가**
 
 스토어에서 설치하면 새 버전이 나올 때 저절로 업데이트됩니다.
 
