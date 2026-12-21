@@ -12,7 +12,7 @@
 - 🧩 크롬 웹 스토어: https://chromewebstore.google.com/detail/jjofofhkpkbkhdkjmobngmpkmbgegmik
 - 🐳 웨일 스토어: https://store.whale.naver.com/detail/mjkflaokpipliimeglogkmkpdhialmed
 - 🌐 엣지 애드온: https://microsoftedge.microsoft.com/addons/detail/gjmgnhcamgfhjpbdbembgpglhbfgkkhk
-- 📄 설명 페이지: https://hessedtov.github.io/korea-mail-notifier/
+- 📄 설명 페이지: https://mail.askers.kr/
 - ▶️ 소개 동영상: https://www.youtube.com/watch?v=K6is-JRe3_g
 
 ![메일 화면 안 빠른 검색 탭](images/screenshot-1.png)
@@ -64,4 +64,4 @@
 - 메일 제목·보낸 사람·날짜 목록만 이 PC의 브라우저 안에 저장하고, 어디로도 보내지 않습니다.
 - 메일 본문과 첨부파일은 가져오지 않으며, 메일을 옮기거나 지우거나 읽음으로 바꾸는 요청을 보내지 않습니다.
 - 개발자 서버가 없고, 분석·광고 도구를 쓰지 않습니다.
-- 자세한 내용: [개인정보처리방침](https://hessedtov.github.io/korea-mail-notifier/school/)
+- 자세한 내용: [개인정보처리방침](https://mail.askers.kr/school/)
