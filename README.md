@@ -13,7 +13,7 @@
 - 🐳 웨일 스토어: https://store.whale.naver.com/detail/mjkflaokpipliimeglogkmkpdhialmed
 - 🌐 엣지 애드온: https://microsoftedge.microsoft.com/addons/detail/gjmgnhcamgfhjpbdbembgpglhbfgkkhk
 - 📄 설명 페이지: https://mail.askers.kr/
-- ▶️ 소개 동영상: https://www.youtube.com/watch?v=K6is-JRe3_g
+- ▶️ 소개 동영상: https://www.youtube.com/watch?v=mYDfE7Qi7kM
 
 ![메일 화면 안 빠른 검색 탭](images/screenshot-1.png)
 
